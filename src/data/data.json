@@ -236,8 +236,8 @@
   },
   {
     "name": "Tecnologia e innovacion",
-    "degree": -1,
-    "promote": false
+    "degree": 9,
+    "promote": true
   },
   {
     "name": "Derecho informatico",
