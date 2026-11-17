@@ -1,0 +1,157 @@
+.overview {
+	display: flex;
+	flex-direction: column;
+}
+
+.eyebrow {
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--color-text-secondary);
+	margin-bottom: 1rem;
+}
+
+.hero {
+	font-size: clamp(4rem, 14vw, 6.5rem);
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: -0.045em;
+	display: flex;
+	align-items: baseline;
+}
+
+.heroValue {
+	color: var(--color-text);
+}
+
+.heroTotal {
+	color: var(--color-text-muted);
+	font-weight: 400;
+	letter-spacing: -0.03em;
+}
+
+.caption {
+	margin-top: 0.75rem;
+	font-size: 1rem;
+	color: var(--color-text-secondary);
+}
+
+/* ---------- Tira de materias ---------- */
+
+.strip {
+	margin-top: 3rem;
+	display: grid;
+	grid-template-columns: repeat(26, minmax(0, 1fr));
+	gap: 3px;
+}
+
+@media (min-width: 40rem) {
+	.strip {
+		grid-template-columns: repeat(52, minmax(0, 1fr));
+		gap: 2px;
+	}
+}
+
+.cellItem {
+	display: flex;
+}
+
+.cell {
+	width: 100%;
+	height: 2.5rem;
+	border-radius: var(--radius-sm);
+	background-color: var(--status-color);
+	transition: opacity 120ms ease-out;
+}
+
+.cell[data-status='pendiente'] {
+	background-color: transparent;
+	box-shadow: inset 0 0 0 1px var(--color-track);
+}
+
+.cell[data-dim] {
+	opacity: 0.35;
+}
+
+.cell:focus-visible {
+	outline-offset: 1px;
+}
+
+/* Lectura de la barra activa: altura fija para que no salte el layout */
+.readout {
+	margin-top: 0.875rem;
+	min-height: 1.5rem;
+	display: flex;
+	align-items: baseline;
+	gap: 0.625rem;
+	font-size: 0.875rem;
+	line-height: 1.5;
+	min-width: 0;
+}
+
+.readoutNumber {
+	font-family: var(--font-mono);
+	font-size: 0.8125rem;
+	color: var(--color-text-muted);
+	font-variant-numeric: tabular-nums;
+}
+
+.readoutName {
+	font-weight: 500;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	min-width: 0;
+}
+
+.readoutMeta {
+	color: var(--color-text-secondary);
+	white-space: nowrap;
+	margin-left: auto;
+}
+
+.readoutHint {
+	color: var(--color-text-muted);
+}
+
+@media (hover: none) {
+	.readoutHint {
+		visibility: hidden;
+	}
+}
+
+/* ---------- Leyenda ---------- */
+
+.legend {
+	margin-top: 1.25rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.5rem;
+	font-size: 0.875rem;
+	color: var(--color-text-secondary);
+}
+
+.legendItem {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	white-space: nowrap;
+}
+
+.legendCount {
+	color: var(--color-text);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+}
+
+.swatch {
+	width: 0.625rem;
+	height: 0.625rem;
+	border-radius: 2px;
+	background-color: var(--status-color);
+	flex-shrink: 0;
+}
+
+.swatch[data-status='pendiente'] {
+	background-color: transparent;
+	box-shadow: inset 0 0 0 1px var(--color-text-muted);
+}

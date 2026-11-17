@@ -1,41 +1,41 @@
 [
   {
-    "name": "Fundamentos de informatica",
+    "name": "Fundamentos de informática",
     "degree": 9,
     "promote": false
   },
   {
-    "name": "Sistemas de informacion I",
+    "name": "Sistemas de información I",
     "degree": 6,
     "promote": false
   },
   {
-    "name": "Pensamiento critico y comunicacion",
+    "name": "Pensamiento crítico y comunicación",
     "degree": 8,
     "promote": true
   },
   {
-    "name": "Teoria de sistemas",
+    "name": "Teoría de sistemas",
     "degree": 8,
     "promote": true
   },
   {
-    "name": "Elementos de algebra y geometria",
+    "name": "Elementos de álgebra y geometría",
     "degree": 6,
     "promote": false
   },
   {
-    "name": "Programacion I",
+    "name": "Programación I",
     "degree": 8,
     "promote": false
   },
   {
-    "name": "Sistemas de representacion",
+    "name": "Sistemas de representación",
     "degree": 8,
     "promote": false
   },
   {
-    "name": "Fundamentos de quimica",
+    "name": "Fundamentos de química",
     "degree": 7,
     "promote": true
   },
@@ -45,22 +45,22 @@
     "promote": true
   },
   {
-    "name": "Matematica discreta",
+    "name": "Matemática discreta",
     "degree": 8,
     "promote": true
   },
   {
-    "name": "Algebra",
+    "name": "Álgebra",
     "degree": 5,
     "promote": false
   },
   {
-    "name": "Programacion II",
+    "name": "Programación II",
     "degree": 9,
     "promote": false
   },
   {
-    "name": "Sistemas de informacion II",
+    "name": "Sistemas de información II",
     "degree": 6,
     "promote": false
   },
@@ -70,17 +70,17 @@
     "promote": true
   },
   {
-    "name": "Fisica I",
+    "name": "Física I",
     "degree": 4,
     "promote": false
   },
   {
-    "name": "Calculo I",
+    "name": "Cálculo I",
     "degree": 6,
     "promote": false
   },
   {
-    "name": "Programacion III",
+    "name": "Programación III",
     "degree": 6,
     "promote": false
   },
@@ -95,12 +95,12 @@
     "promote": true
   },
   {
-    "name": "Ingenieria de datos I",
+    "name": "Ingeniería de datos I",
     "degree": 9,
     "promote": false
   },
   {
-    "name": "Calculo II",
+    "name": "Cálculo II",
     "degree": 7,
     "promote": false
   },
@@ -110,22 +110,22 @@
     "promote": false
   },
   {
-    "name": "Seminario de integracion profesional",
+    "name": "Seminario de integración profesional",
     "degree": 8,
     "promote": false
   },
   {
-    "name": "Teleinformatica y redes",
+    "name": "Teleinformática y redes",
     "degree": 7,
     "promote": false
   },
   {
-    "name": "Ingenieria de datos II",
+    "name": "Ingeniería de datos II",
     "degree": 9,
     "promote": false
   },
   {
-    "name": "Probabilidad y estadistica",
+    "name": "Probabilidad y estadística",
     "degree": 8,
     "promote": true
   },
@@ -140,22 +140,22 @@
     "promote": false
   },
   {
-    "name": "Ingenieria de software",
+    "name": "Ingeniería de software",
     "degree": 10,
     "promote": false
   },
   {
-    "name": "Fisica II",
+    "name": "Física II",
     "degree": 0,
     "promote": false
   },
   {
-    "name": "Teoria de la computacion",
+    "name": "Teoría de la computación",
     "degree": 2,
     "promote": false
   },
   {
-    "name": "Estadistica Avanzada",
+    "name": "Estadística avanzada",
     "degree": 7,
     "promote": false
   },
@@ -165,7 +165,7 @@
     "promote": false
   },
   {
-    "name": "Direccion de proyectos informaticos",
+    "name": "Dirección de proyectos informáticos",
     "degree": 9,
     "promote": true
   },
@@ -175,12 +175,12 @@
     "promote": false
   },
   {
-    "name": "Seguridad e integracion de la informacion",
+    "name": "Seguridad e integración de la información",
     "degree": 9,
     "promote": true
   },
   {
-    "name": "Modelado y simulacion",
+    "name": "Modelado y simulación",
     "degree": 5,
     "promote": false
   },
@@ -190,7 +190,7 @@
     "promote": false
   },
   {
-    "name": "Evaluacion de proyectos informaticos",
+    "name": "Evaluación de proyectos informáticos",
     "degree": 8,
     "promote": false
   },
@@ -200,12 +200,12 @@
     "promote": false
   },
   {
-    "name": "Tecnologia y medio ambiente",
+    "name": "Tecnología y medio ambiente",
     "degree": 3,
     "promote": false
   },
   {
-    "name": "Practica profesional supervisada",
+    "name": "Práctica profesional supervisada",
     "degree": 10,
     "promote": false
   },
@@ -215,12 +215,12 @@
     "promote": true
   },
   {
-    "name": "Tendencias tecnologicas",
+    "name": "Tendencias tecnológicas",
     "degree": 0,
     "promote": false
   },
   {
-    "name": "Proyecto final de ingenieria informatica",
+    "name": "Proyecto final de ingeniería informática",
     "degree": 0,
     "promote": false
   },
@@ -230,17 +230,17 @@
     "promote": true
   },
   {
-    "name": "Negocios tecnologicos",
+    "name": "Negocios tecnológicos",
     "degree": 8,
     "promote": false
   },
   {
-    "name": "Tecnologia e innovacion",
+    "name": "Tecnología e innovación",
     "degree": 9,
     "promote": true
   },
   {
-    "name": "Derecho informatico",
+    "name": "Derecho informático",
     "degree": -1,
     "promote": false
   },
